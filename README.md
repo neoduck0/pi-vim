@@ -67,3 +67,7 @@ pi remove git:github.com/neoduck0/pi-vim
 ```
 
 For a local checkout, use `pi remove .` from its root instead. Run `/reload` to apply the change.
+
+## License
+
+[MIT](LICENSE).

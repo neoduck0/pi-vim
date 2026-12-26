@@ -2,6 +2,7 @@
   "name": "pi-vim",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "description": "Vim-style modal editing for the Pi coding agent's prompt editor.",
   "type": "module",
   "keywords": ["pi-package", "pi-extension", "vim"],
